@@ -1,5 +1,5 @@
 // JARVIS service worker: offline cache + notification taps
-const C="jarvis-v72b";
+const C="jarvis-v72c";
 self.addEventListener("install",e=>{ self.skipWaiting(); e.waitUntil(caches.open(C).then(c=>c.addAll(["./"]).catch(()=>{}))); });
 self.addEventListener("activate",e=>{ e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>/^jarvis-v\d+$/.test(x)&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())); });
 self.addEventListener("fetch",e=>{
