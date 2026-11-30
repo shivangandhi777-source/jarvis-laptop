@@ -18,6 +18,16 @@ Open `index.html` in Chrome (or serve this folder over HTTPS). Add your own AI k
 - Voice, camera, hand tracking and real AI replies need a key and browser permissions on your device, and were not tested here.
 - The Windows companion (approvals, files) is a separate app and is not connected to this page yet.
 
+## Screenshots
+
+Home (Swiss Meadow), Apps (Iceland Dusk), Home (Japan Autumn):
+
+![Home, Swiss Meadow](https://github.com/user-attachments/assets/e01f361a-93ff-4eba-97d7-92eb12314420)
+
+![Apps, Iceland Dusk](https://github.com/user-attachments/assets/c4bf7db0-4377-4ce6-bb8c-b050482305db)
+
+![Home, Japan Autumn](https://github.com/user-attachments/assets/3610dfae-3cbe-403e-bfdf-04c2157d8934)
+
 ## Files
 
 - `index.html` - the whole app (same file as the phone repo)
